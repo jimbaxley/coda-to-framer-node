@@ -4,7 +4,7 @@ import { sendJson } from "./sync.js";
 // The pack can only reach one domain (vercel.app), so it calls here and this
 // relays the row values unchanged. Nothing reads the Coda API.
 
-const DEFAULT_CONVEX_SITE_URL = "https://oceanic-greyhound-532.convex.site";
+const DEFAULT_CONVEX_SITE_URL = "https://amiable-mink-90.convex.site";
 
 async function readJsonBody(req) {
   if (req.body && typeof req.body === "object") return req.body;

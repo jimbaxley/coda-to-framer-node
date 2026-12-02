@@ -26,7 +26,7 @@ If the value does not match before `maxAttempts`, the job fails before writing t
 
 - `CODA_API_TOKEN` - Coda API token with access to the source doc
 - `FRAMER_API_KEY` - Framer Server API key
-- `CONVEX_SITE_URL` - Convex HTTP actions URL for event staging (TeamUP NC dev: `https://oceanic-greyhound-532.convex.site`)
+- `CONVEX_SITE_URL` - Convex HTTP actions URL for event staging (TeamUP NC: `https://amiable-mink-90.convex.site`)
 - `CONVEX_EVENTS_UPSERT_PATH` - Convex event upsert endpoint path (default: `/coda/events/upsert`)
 - `CODA_SYNC_SECRET` - bearer token shared with the Convex `CODA_SYNC_SECRET` env var
 - `CONVEX_SYNC_ENABLED` - set to `false` to skip Convex staging for row syncs (default: `true`)

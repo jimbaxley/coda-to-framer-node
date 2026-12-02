@@ -5,6 +5,9 @@
     },
     "api/convex-push.js": {
       "maxDuration": 120
+    },
+    "api/convex-results.js": {
+      "maxDuration": 30
     }
   }
 }
